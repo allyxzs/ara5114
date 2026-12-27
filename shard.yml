@@ -1,0 +1,10 @@
+name: ara5114
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Digital Strategy Games Curator — digital strategy games curator with annotated selection, criteria, personal rankings and local recommendations (ARA 5114, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5114:
+    main: src/main.cr
